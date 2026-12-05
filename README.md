@@ -36,16 +36,16 @@
 
 #### 🔨 My recent Pull Requests
 
+- [test: fix flaky webkit e2e checks](https://github.com/abdounikarim/velib/pull/73) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (today)
+- [Svelte 1/5: render the map page with Svelte 5](https://github.com/abdounikarim/velib/pull/72) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (today)
+- [Remove the .env file, which the app no longer needs](https://github.com/abdounikarim/velib/pull/71) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (today)
+- [Show a flag next to each language in the language menu](https://github.com/abdounikarim/velib/pull/70) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (today)
+- [Draw the map with Leaflet and OpenStreetMap, without an API key](https://github.com/abdounikarim/velib/pull/69) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (today)
+- [Deploy the site on Vercel, with dev as pre-production](https://github.com/abdounikarim/velib/pull/68) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (today)
 - [Catch-up: bring steps 57 to 71 into dev](https://github.com/abdounikarim/velib/pull/67) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (today)
 - [Catch-up: bring steps 05 to 56 into dev](https://github.com/abdounikarim/velib/pull/66) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (today)
 - [Fix the WCAG 2.2 AA audit findings (B17)](https://github.com/abdounikarim/velib/pull/65) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (today)
 - [Add Spanish, Dutch and German](https://github.com/abdounikarim/velib/pull/64) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (today)
-- [Translate the app into English, with a language menu](https://github.com/abdounikarim/velib/pull/63) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (today)
-- [Add a station list as an alternative to the map](https://github.com/abdounikarim/velib/pull/62) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (today)
-- [Remove jQuery](https://github.com/abdounikarim/velib/pull/61) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (today)
-- [Remove Materialize](https://github.com/abdounikarim/velib/pull/60) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (today)
-- [Style buttons, panels and colors without Materialize classes](https://github.com/abdounikarim/velib/pull/59) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (today)
-- [Rewrite the mobile menu and the slideshow without Materialize (B16)](https://github.com/abdounikarim/velib/pull/58) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (today)
 
 #### 📓 Gists I wrote
 
