@@ -36,6 +36,9 @@
 
 #### 🔨 My recent Pull Requests
 
+- [ci: run smoke tests against each Vercel deployment (step 15)](https://github.com/abdounikarim/velib/pull/83) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (today)
+- [feat: start in the browser&#39;s language on a first visit (step 91)](https://github.com/abdounikarim/velib/pull/82) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (today)
+- [feat: start in the browser&#39;s language on a first visit (step 91)](https://github.com/abdounikarim/velib/pull/81) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (today)
 - [feat: send a strict Content Security Policy (step 82)](https://github.com/abdounikarim/velib/pull/80) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (today)
 - [feat: read the Vélo&#39;v feed through a cached Vercel relay (step 90)](https://github.com/abdounikarim/velib/pull/79) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (today)
 - [feat: self-host the icons and the font (step 81)](https://github.com/abdounikarim/velib/pull/78) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (today)
@@ -43,9 +46,6 @@
 - [refactor: turn the station panel, the reservation and the signature into Svelte components (Svelte 4/5)](https://github.com/abdounikarim/velib/pull/76) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (today)
 - [refactor: Svelte 3/5, data states, station list and language menu components](https://github.com/abdounikarim/velib/pull/75) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (today)
 - [refactor: Svelte 2/5, menu, slideshow and message dialog components](https://github.com/abdounikarim/velib/pull/74) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (1 day ago)
-- [test: fix flaky webkit e2e checks](https://github.com/abdounikarim/velib/pull/73) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (1 day ago)
-- [Svelte 1/5: render the map page with Svelte 5](https://github.com/abdounikarim/velib/pull/72) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (1 day ago)
-- [Remove the .env file, which the app no longer needs](https://github.com/abdounikarim/velib/pull/71) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (1 day ago)
 
 #### 📓 Gists I wrote
 
