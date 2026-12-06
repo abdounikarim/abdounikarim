@@ -36,16 +36,16 @@
 
 #### 🔨 My recent Pull Requests
 
+- [feat: send a strict Content Security Policy (step 82)](https://github.com/abdounikarim/velib/pull/80) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (today)
+- [feat: read the Vélo&#39;v feed through a cached Vercel relay (step 90)](https://github.com/abdounikarim/velib/pull/79) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (today)
+- [feat: self-host the icons and the font (step 81)](https://github.com/abdounikarim/velib/pull/78) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (today)
+- [refactor: Svelte 5/5, map component and cleanup](https://github.com/abdounikarim/velib/pull/77) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (today)
+- [refactor: turn the station panel, the reservation and the signature into Svelte components (Svelte 4/5)](https://github.com/abdounikarim/velib/pull/76) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (today)
 - [refactor: Svelte 3/5, data states, station list and language menu components](https://github.com/abdounikarim/velib/pull/75) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (today)
 - [refactor: Svelte 2/5, menu, slideshow and message dialog components](https://github.com/abdounikarim/velib/pull/74) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (1 day ago)
 - [test: fix flaky webkit e2e checks](https://github.com/abdounikarim/velib/pull/73) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (1 day ago)
 - [Svelte 1/5: render the map page with Svelte 5](https://github.com/abdounikarim/velib/pull/72) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (1 day ago)
 - [Remove the .env file, which the app no longer needs](https://github.com/abdounikarim/velib/pull/71) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (1 day ago)
-- [Show a flag next to each language in the language menu](https://github.com/abdounikarim/velib/pull/70) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (1 day ago)
-- [Draw the map with Leaflet and OpenStreetMap, without an API key](https://github.com/abdounikarim/velib/pull/69) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (1 day ago)
-- [Deploy the site on Vercel, with dev as pre-production](https://github.com/abdounikarim/velib/pull/68) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (1 day ago)
-- [Catch-up: bring steps 57 to 71 into dev](https://github.com/abdounikarim/velib/pull/67) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (1 day ago)
-- [Catch-up: bring steps 05 to 56 into dev](https://github.com/abdounikarim/velib/pull/66) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (1 day ago)
 
 #### 📓 Gists I wrote
 
