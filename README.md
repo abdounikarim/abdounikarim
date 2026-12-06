@@ -36,16 +36,16 @@
 
 #### 🔨 My recent Pull Requests
 
-- [test: fix flaky webkit e2e checks](https://github.com/abdounikarim/velib/pull/73) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (today)
-- [Svelte 1/5: render the map page with Svelte 5](https://github.com/abdounikarim/velib/pull/72) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (today)
-- [Remove the .env file, which the app no longer needs](https://github.com/abdounikarim/velib/pull/71) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (today)
-- [Show a flag next to each language in the language menu](https://github.com/abdounikarim/velib/pull/70) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (today)
-- [Draw the map with Leaflet and OpenStreetMap, without an API key](https://github.com/abdounikarim/velib/pull/69) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (today)
-- [Deploy the site on Vercel, with dev as pre-production](https://github.com/abdounikarim/velib/pull/68) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (today)
-- [Catch-up: bring steps 57 to 71 into dev](https://github.com/abdounikarim/velib/pull/67) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (today)
-- [Catch-up: bring steps 05 to 56 into dev](https://github.com/abdounikarim/velib/pull/66) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (today)
-- [Fix the WCAG 2.2 AA audit findings (B17)](https://github.com/abdounikarim/velib/pull/65) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (today)
-- [Add Spanish, Dutch and German](https://github.com/abdounikarim/velib/pull/64) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (today)
+- [refactor: Svelte 3/5, data states, station list and language menu components](https://github.com/abdounikarim/velib/pull/75) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (today)
+- [refactor: Svelte 2/5, menu, slideshow and message dialog components](https://github.com/abdounikarim/velib/pull/74) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (1 day ago)
+- [test: fix flaky webkit e2e checks](https://github.com/abdounikarim/velib/pull/73) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (1 day ago)
+- [Svelte 1/5: render the map page with Svelte 5](https://github.com/abdounikarim/velib/pull/72) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (1 day ago)
+- [Remove the .env file, which the app no longer needs](https://github.com/abdounikarim/velib/pull/71) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (1 day ago)
+- [Show a flag next to each language in the language menu](https://github.com/abdounikarim/velib/pull/70) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (1 day ago)
+- [Draw the map with Leaflet and OpenStreetMap, without an API key](https://github.com/abdounikarim/velib/pull/69) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (1 day ago)
+- [Deploy the site on Vercel, with dev as pre-production](https://github.com/abdounikarim/velib/pull/68) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (1 day ago)
+- [Catch-up: bring steps 57 to 71 into dev](https://github.com/abdounikarim/velib/pull/67) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (1 day ago)
+- [Catch-up: bring steps 05 to 56 into dev](https://github.com/abdounikarim/velib/pull/66) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (1 day ago)
 
 #### 📓 Gists I wrote
 
