@@ -36,16 +36,13 @@
 
 #### 🔨 My recent Pull Requests
 
+- [ci: release to production by pushing a version tag (step 16)](https://github.com/abdounikarim/velib/pull/84) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (today)
 - [ci: run smoke tests against each Vercel deployment (step 15)](https://github.com/abdounikarim/velib/pull/83) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (1 day ago)
 - [feat: start in the browser&#39;s language on a first visit (step 91)](https://github.com/abdounikarim/velib/pull/82) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (1 day ago)
 - [feat: start in the browser&#39;s language on a first visit (step 91)](https://github.com/abdounikarim/velib/pull/81) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (1 day ago)
 - [feat: send a strict Content Security Policy (step 82)](https://github.com/abdounikarim/velib/pull/80) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (1 day ago)
 - [feat: read the Vélo&#39;v feed through a cached Vercel relay (step 90)](https://github.com/abdounikarim/velib/pull/79) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (1 day ago)
 - [feat: self-host the icons and the font (step 81)](https://github.com/abdounikarim/velib/pull/78) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (1 day ago)
-- [refactor: Svelte 5/5, map component and cleanup](https://github.com/abdounikarim/velib/pull/77) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (1 day ago)
-- [refactor: turn the station panel, the reservation and the signature into Svelte components (Svelte 4/5)](https://github.com/abdounikarim/velib/pull/76) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (1 day ago)
-- [refactor: Svelte 3/5, data states, station list and language menu components](https://github.com/abdounikarim/velib/pull/75) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (1 day ago)
-- [refactor: Svelte 2/5, menu, slideshow and message dialog components](https://github.com/abdounikarim/velib/pull/74) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (2 days ago)
 
 #### 📓 Gists I wrote
 
