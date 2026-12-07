@@ -13,9 +13,9 @@
 - [abdounikarim/resume-content-demo](https://github.com/abdounikarim/resume-content-demo) -  (2 months ago)
 - [abdounikarim/22003-doctrine-numeric-value-reproducer](https://github.com/abdounikarim/22003-doctrine-numeric-value-reproducer) -  (4 months ago)
 - [ProofOfConceptFactory/poc-nestjs](https://github.com/ProofOfConceptFactory/poc-nestjs) -  (4 months ago)
-- [ProofOfConceptFactory/poc-symfony-doctrine-postgresql](https://github.com/ProofOfConceptFactory/poc-symfony-doctrine-postgresql) -  (4 months ago)
+- [ProofOfConceptFactory/poc-symfony-doctrine-mysql](https://github.com/ProofOfConceptFactory/poc-symfony-doctrine-mysql) -  (4 months ago)
 - [ProofOfConceptFactory/poc-symfony-doctrine-mariadb](https://github.com/ProofOfConceptFactory/poc-symfony-doctrine-mariadb) -  (4 months ago)
-- [ProofOfConceptFactory/poc-nuxt](https://github.com/ProofOfConceptFactory/poc-nuxt) - Hello from Nuxt!👋 application  (4 months ago)
+- [ProofOfConceptFactory/poc-symfony-doctrine-postgresql](https://github.com/ProofOfConceptFactory/poc-symfony-doctrine-postgresql) -  (4 months ago)
 
 #### 🌱 My latest projects
 
@@ -36,16 +36,16 @@
 
 #### 🔨 My recent Pull Requests
 
-- [ci: run smoke tests against each Vercel deployment (step 15)](https://github.com/abdounikarim/velib/pull/83) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (today)
-- [feat: start in the browser&#39;s language on a first visit (step 91)](https://github.com/abdounikarim/velib/pull/82) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (today)
-- [feat: start in the browser&#39;s language on a first visit (step 91)](https://github.com/abdounikarim/velib/pull/81) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (today)
-- [feat: send a strict Content Security Policy (step 82)](https://github.com/abdounikarim/velib/pull/80) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (today)
-- [feat: read the Vélo&#39;v feed through a cached Vercel relay (step 90)](https://github.com/abdounikarim/velib/pull/79) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (today)
-- [feat: self-host the icons and the font (step 81)](https://github.com/abdounikarim/velib/pull/78) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (today)
-- [refactor: Svelte 5/5, map component and cleanup](https://github.com/abdounikarim/velib/pull/77) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (today)
-- [refactor: turn the station panel, the reservation and the signature into Svelte components (Svelte 4/5)](https://github.com/abdounikarim/velib/pull/76) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (today)
-- [refactor: Svelte 3/5, data states, station list and language menu components](https://github.com/abdounikarim/velib/pull/75) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (today)
-- [refactor: Svelte 2/5, menu, slideshow and message dialog components](https://github.com/abdounikarim/velib/pull/74) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (1 day ago)
+- [ci: run smoke tests against each Vercel deployment (step 15)](https://github.com/abdounikarim/velib/pull/83) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (1 day ago)
+- [feat: start in the browser&#39;s language on a first visit (step 91)](https://github.com/abdounikarim/velib/pull/82) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (1 day ago)
+- [feat: start in the browser&#39;s language on a first visit (step 91)](https://github.com/abdounikarim/velib/pull/81) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (1 day ago)
+- [feat: send a strict Content Security Policy (step 82)](https://github.com/abdounikarim/velib/pull/80) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (1 day ago)
+- [feat: read the Vélo&#39;v feed through a cached Vercel relay (step 90)](https://github.com/abdounikarim/velib/pull/79) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (1 day ago)
+- [feat: self-host the icons and the font (step 81)](https://github.com/abdounikarim/velib/pull/78) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (1 day ago)
+- [refactor: Svelte 5/5, map component and cleanup](https://github.com/abdounikarim/velib/pull/77) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (1 day ago)
+- [refactor: turn the station panel, the reservation and the signature into Svelte components (Svelte 4/5)](https://github.com/abdounikarim/velib/pull/76) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (1 day ago)
+- [refactor: Svelte 3/5, data states, station list and language menu components](https://github.com/abdounikarim/velib/pull/75) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (1 day ago)
+- [refactor: Svelte 2/5, menu, slideshow and message dialog components](https://github.com/abdounikarim/velib/pull/74) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (2 days ago)
 
 #### 📓 Gists I wrote
 
