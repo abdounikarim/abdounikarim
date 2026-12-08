@@ -36,13 +36,6 @@
 
 #### 🔨 My recent Pull Requests
 
-- [ci: release to production by pushing a version tag (step 16)](https://github.com/abdounikarim/velib/pull/84) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (today)
-- [ci: run smoke tests against each Vercel deployment (step 15)](https://github.com/abdounikarim/velib/pull/83) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (1 day ago)
-- [feat: start in the browser&#39;s language on a first visit (step 91)](https://github.com/abdounikarim/velib/pull/82) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (1 day ago)
-- [feat: start in the browser&#39;s language on a first visit (step 91)](https://github.com/abdounikarim/velib/pull/81) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (1 day ago)
-- [feat: send a strict Content Security Policy (step 82)](https://github.com/abdounikarim/velib/pull/80) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (1 day ago)
-- [feat: read the Vélo&#39;v feed through a cached Vercel relay (step 90)](https://github.com/abdounikarim/velib/pull/79) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (1 day ago)
-- [feat: self-host the icons and the font (step 81)](https://github.com/abdounikarim/velib/pull/78) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (1 day ago)
 
 #### 📓 Gists I wrote
 
@@ -63,7 +56,7 @@
 - [abdounikarim/demo](https://github.com/abdounikarim/demo) -  (2 years ago)
 - [lencx/ChatGPT](https://github.com/lencx/ChatGPT) - ❄️ ChatGPT Desktop Application (Mac, Windows and Linux) (2 years ago)
 - [drknzz/GitHub-Achievements](https://github.com/drknzz/GitHub-Achievements) - 🔥 A Complete List of GitHub Profile Badges and Achievements 🔥 (3 years ago)
-- [philcook/brew-php-switcher](https://github.com/philcook/brew-php-switcher) - Brew PHP switcher is a simple shell script to switch your apache and CLI quickly between major versions of PHP. If you support multiple products/projects that are built using either brand new or old legacy PHP functionality. For users of Homebrew (or brew for short) currently only. (3 years ago)
+- [philcook/brew-php-switcher](https://github.com/philcook/brew-php-switcher) - Brew PHP switcher is a simple shell script to switch your apache and CLI quickly between major versions of PHP. If you support multiple products/projects that are built using either brand new or old legacy PHP functionality. For users of Homebrew (or brew for short) currently only. (4 years ago)
 
 #### 👯 Check out some of my recent followers
 
