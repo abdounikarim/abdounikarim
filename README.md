@@ -36,7 +36,7 @@
 
 #### 🔨 My recent Pull Requests
 
-- [docs: add the MIT license and complete the README (step 19)](https://github.com/abdounikarim/velib/pull/85) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (today)
+- [docs: add the MIT license and complete the README (step 19)](https://github.com/abdounikarim/velib/pull/85) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (1 day ago)
 
 #### 📓 Gists I wrote
 
