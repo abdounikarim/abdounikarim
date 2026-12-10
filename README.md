@@ -6,7 +6,7 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [abdounikarim/os](https://github.com/abdounikarim/os) -  (2 weeks ago)
+- [abdounikarim/os](https://github.com/abdounikarim/os) -  (3 weeks ago)
 - [abdounikarim/learning-symfony-docs](https://github.com/abdounikarim/learning-symfony-docs) - The Symfony Documentation! (2 months ago)
 - [abdounikarim/symfony-book](https://github.com/abdounikarim/symfony-book) - Symfony Book - The fast track (2 months ago)
 - [abdounikarim/resume](https://github.com/abdounikarim/resume) -  (2 months ago)
@@ -36,7 +36,7 @@
 
 #### 🔨 My recent Pull Requests
 
-- [docs: add the MIT license and complete the README (step 19)](https://github.com/abdounikarim/velib/pull/85) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (1 day ago)
+- [docs: add the MIT license and complete the README (step 19)](https://github.com/abdounikarim/velib/pull/85) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (2 days ago)
 
 #### 📓 Gists I wrote
 
