@@ -32,11 +32,10 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [symfony/symfony](https://github.com/symfony/symfony) ([v8.2.0](https://github.com/symfony/symfony/releases/tag/v8.2.0), 1 week ago) - The Symfony PHP framework
+- [symfony/symfony](https://github.com/symfony/symfony) ([v8.2.1](https://github.com/symfony/symfony/releases/tag/v8.2.1), today) - The Symfony PHP framework
 
 #### 🔨 My recent Pull Requests
 
-- [docs: add the MIT license and complete the README (step 19)](https://github.com/abdounikarim/velib/pull/85) on [abdounikarim/velib](https://github.com/abdounikarim/velib) (2 days ago)
 
 #### 📓 Gists I wrote
 
