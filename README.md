@@ -11,7 +11,7 @@
 - [abdounikarim/symfony-book](https://github.com/abdounikarim/symfony-book) - Symfony Book - The fast track (3 months ago)
 - [abdounikarim/resume](https://github.com/abdounikarim/resume) -  (3 months ago)
 - [abdounikarim/resume-content-demo](https://github.com/abdounikarim/resume-content-demo) -  (3 months ago)
-- [abdounikarim/22003-doctrine-numeric-value-reproducer](https://github.com/abdounikarim/22003-doctrine-numeric-value-reproducer) -  (4 months ago)
+- [abdounikarim/22003-doctrine-numeric-value-reproducer](https://github.com/abdounikarim/22003-doctrine-numeric-value-reproducer) -  (5 months ago)
 - [ProofOfConceptFactory/poc-symfony-doctrine-mysql](https://github.com/ProofOfConceptFactory/poc-symfony-doctrine-mysql) -  (5 months ago)
 - [ProofOfConceptFactory/poc-next-js](https://github.com/ProofOfConceptFactory/poc-next-js) -  (5 months ago)
 - [ProofOfConceptFactory/poc-nuxt](https://github.com/ProofOfConceptFactory/poc-nuxt) - Hello from Nuxt!👋 application  (5 months ago)
@@ -32,20 +32,20 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [symfony/symfony](https://github.com/symfony/symfony) ([v8.2.3](https://github.com/symfony/symfony/releases/tag/v8.2.3), today) - The Symfony PHP framework
+- [symfony/symfony](https://github.com/symfony/symfony) ([v8.2.3](https://github.com/symfony/symfony/releases/tag/v8.2.3), 1 day ago) - The Symfony PHP framework
 
 #### 🔨 My recent Pull Requests
 
-- [Step 10: Remove jQuery and improve accessibility](https://github.com/abdounikarim/game/pull/10) on [abdounikarim/game](https://github.com/abdounikarim/game) (1 day ago)
-- [Step 9: Fix the display](https://github.com/abdounikarim/game/pull/9) on [abdounikarim/game](https://github.com/abdounikarim/game) (1 day ago)
-- [Step 8: Rework turns and combat](https://github.com/abdounikarim/game/pull/8) on [abdounikarim/game](https://github.com/abdounikarim/game) (1 day ago)
-- [Step 7: Rewrite movement](https://github.com/abdounikarim/game/pull/7) on [abdounikarim/game](https://github.com/abdounikarim/game) (1 day ago)
-- [Step 6: Add CI and deploy to GitHub Pages](https://github.com/abdounikarim/game/pull/6) on [abdounikarim/game](https://github.com/abdounikarim/game) (1 day ago)
-- [Step 5: Test the entire app](https://github.com/abdounikarim/game/pull/5) on [abdounikarim/game](https://github.com/abdounikarim/game) (1 day ago)
-- [Step 4: Convert to TypeScript](https://github.com/abdounikarim/game/pull/4) on [abdounikarim/game](https://github.com/abdounikarim/game) (1 day ago)
-- [Step 3: Add Vite](https://github.com/abdounikarim/game/pull/3) on [abdounikarim/game](https://github.com/abdounikarim/game) (1 day ago)
-- [Step 2: Add pnpm and a linter](https://github.com/abdounikarim/game/pull/2) on [abdounikarim/game](https://github.com/abdounikarim/game) (1 day ago)
-- [Step 1: Prepare the project](https://github.com/abdounikarim/game/pull/1) on [abdounikarim/game](https://github.com/abdounikarim/game) (1 day ago)
+- [Step 10: Remove jQuery and improve accessibility](https://github.com/abdounikarim/game/pull/10) on [abdounikarim/game](https://github.com/abdounikarim/game) (2 days ago)
+- [Step 9: Fix the display](https://github.com/abdounikarim/game/pull/9) on [abdounikarim/game](https://github.com/abdounikarim/game) (2 days ago)
+- [Step 8: Rework turns and combat](https://github.com/abdounikarim/game/pull/8) on [abdounikarim/game](https://github.com/abdounikarim/game) (2 days ago)
+- [Step 7: Rewrite movement](https://github.com/abdounikarim/game/pull/7) on [abdounikarim/game](https://github.com/abdounikarim/game) (2 days ago)
+- [Step 6: Add CI and deploy to GitHub Pages](https://github.com/abdounikarim/game/pull/6) on [abdounikarim/game](https://github.com/abdounikarim/game) (2 days ago)
+- [Step 5: Test the entire app](https://github.com/abdounikarim/game/pull/5) on [abdounikarim/game](https://github.com/abdounikarim/game) (2 days ago)
+- [Step 4: Convert to TypeScript](https://github.com/abdounikarim/game/pull/4) on [abdounikarim/game](https://github.com/abdounikarim/game) (2 days ago)
+- [Step 3: Add Vite](https://github.com/abdounikarim/game/pull/3) on [abdounikarim/game](https://github.com/abdounikarim/game) (2 days ago)
+- [Step 2: Add pnpm and a linter](https://github.com/abdounikarim/game/pull/2) on [abdounikarim/game](https://github.com/abdounikarim/game) (2 days ago)
+- [Step 1: Prepare the project](https://github.com/abdounikarim/game/pull/1) on [abdounikarim/game](https://github.com/abdounikarim/game) (2 days ago)
 
 #### 📓 Gists I wrote
 
