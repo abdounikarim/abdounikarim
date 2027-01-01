@@ -44,6 +44,7 @@
 - [Step 5: Test the entire app](https://github.com/abdounikarim/game/pull/5) on [abdounikarim/game](https://github.com/abdounikarim/game) (3 days ago)
 - [Step 4: Convert to TypeScript](https://github.com/abdounikarim/game/pull/4) on [abdounikarim/game](https://github.com/abdounikarim/game) (3 days ago)
 - [Step 3: Add Vite](https://github.com/abdounikarim/game/pull/3) on [abdounikarim/game](https://github.com/abdounikarim/game) (3 days ago)
+- [Step 2: Add pnpm and a linter](https://github.com/abdounikarim/game/pull/2) on [abdounikarim/game](https://github.com/abdounikarim/game) (3 days ago)
 
 #### 📓 Gists I wrote
 
